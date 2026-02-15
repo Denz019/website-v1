@@ -1,0 +1,129 @@
+/********************Mobil ********************/
+.galleri_grid_1-1-1-1 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  object-fit: cover;
+  align-items: stretch;
+}
+.galleri_1,
+.galleri_4 {
+  grid-column: 1 / span 2;
+}
+.galleri_5 {
+  grid-column: 1 / span 2;
+  grid-row: 4 / span 1;
+}
+.galleri_6 {
+  grid-column: 1 / span 2;
+  grid-row: 5 / span 1;
+}
+/******************* Desktop ********************/
+
+@media (min-width: 1000px) {
+  /******************* Forside *******************/
+  .forside_grid_2-1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 10px;
+    margin: 3rem;
+  }
+  .forside_grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .dl_grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-left: 2rem;
+  }
+  .order {
+    order: -1;
+  }
+
+  /******************* Min Comp *******************/
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  /******************* Operativsystemer *******************/
+  .grid_5-3 {
+    display: grid;
+    grid-template-columns: 5fr 3fr;
+    align-items: start;
+    gap: 20px;
+  }
+
+  .grid_2-3 {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    align-items: start;
+    gap: 20px;
+  }
+
+  .grid_3-2 {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    align-items: start;
+    gap: 20px;
+  }
+
+  aside {
+    display: grid;
+    gap: 1.5rem;
+  }
+  /******************* Komponenter *******************/
+  .grid_1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+  }
+
+  .column {
+    display: flex;
+    flex-direction: column;
+  }
+  .column :last-child {
+    margin-top: auto;
+  }
+  /******************* Galleri *******************/
+  .galleri_grid_1-1-1-1 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    object-fit: cover;
+    align-items: stretch;
+  }
+
+  .galleri_1 {
+    grid-column: 1 / span 2;
+    grid-row: 1 / span 2;
+  }
+  .galleri_2 {
+    grid-column: 3 / span 1;
+    grid-row: 1 / span 1;
+  }
+  .galleri_3 {
+    grid-column: 4 / span 1;
+    grid-row: 1 / span 1;
+  }
+  .galleri_4 {
+    grid-column: 3 / span 2;
+    grid-row: 2 / span 1;
+  }
+  .galleri_5 {
+    grid-column: 1 / span 1;
+    grid-row: 3 / span 1;
+  }
+  .galleri_6 {
+    grid-column: 2 / span 3;
+    grid-row: 3 / span 1;
+  }
+
+  .galleri_grid_1-1-1-1 img {
+    object-fit: cover;
+  }
+}
